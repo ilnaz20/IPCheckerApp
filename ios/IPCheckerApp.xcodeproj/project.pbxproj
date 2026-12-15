@@ -1,0 +1,312 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		51D6A8F81C5B4E4BAF44014E /* IPCheckerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBFCF62D282147208E03E9C1 /* IPCheckerApp.swift */; };
+		449842F0C1EB4D868F240458 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 42F5BC8EA2D0409184E41859 /* Assets.xcassets */; };
+		052FB7BA4A7B40158CFCF73E /* IPNetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E825BBA56A1C41B3818E2838 /* IPNetworkService.swift */; };
+		387A3F6D67414A6680BA5D74 /* IPModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14E48F5DE8E04B088CB242FB /* IPModels.swift */; };
+		A57D01C792ED45E19FCA5466 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93008C1B360B4BBFB353311D /* ContentView.swift */; };
+		42FF06F9FD6D422FA9E2B079 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34E5ADD739DA4581BDE8B49B /* DashboardView.swift */; };
+		85DBB78EE28B404C9DC50EAB /* PortScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC1151820AD04A949F347BC1 /* PortScannerView.swift */; };
+		965BAE267FEE4975A462929B /* SpeedTestView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDD87E6D4A23484C8AC26C15 /* SpeedTestView.swift */; };
+		38B3585EA08B4A8A9B68BF00 /* WebCompanionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05B81EE5E9AB420E975A9215 /* WebCompanionView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		85B3084F4E14484EBB5D0768 /* IPCheckerApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IPCheckerApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FBFCF62D282147208E03E9C1 /* IPCheckerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "IPCheckerApp.swift"; sourceTree = "<group>"; };
+		8E6A7D4F1EAD448A9BD649B9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		42F5BC8EA2D0409184E41859 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		E825BBA56A1C41B3818E2838 /* IPNetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "IPNetworkService.swift"; sourceTree = "<group>"; };
+		14E48F5DE8E04B088CB242FB /* IPModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "IPModels.swift"; sourceTree = "<group>"; };
+		93008C1B360B4BBFB353311D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView.swift"; sourceTree = "<group>"; };
+		34E5ADD739DA4581BDE8B49B /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DashboardView.swift"; sourceTree = "<group>"; };
+		DC1151820AD04A949F347BC1 /* PortScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PortScannerView.swift"; sourceTree = "<group>"; };
+		FDD87E6D4A23484C8AC26C15 /* SpeedTestView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SpeedTestView.swift"; sourceTree = "<group>"; };
+		05B81EE5E9AB420E975A9215 /* WebCompanionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WebCompanionView.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		353E27F9189D41038781DFEB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1ABC4BD9AB114BD8B8A9DF28 = {
+			isa = PBXGroup;
+			children = (
+				B3A413EC96C84E80B28D591D /* IPCheckerApp */,
+				B8C9543679DA465C97309672 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B8C9543679DA465C97309672 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				85B3084F4E14484EBB5D0768 /* IPCheckerApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B3A413EC96C84E80B28D591D /* IPCheckerApp */ = {
+			isa = PBXGroup;
+			children = (
+				FBFCF62D282147208E03E9C1 /* IPCheckerApp.swift */,
+				8E6A7D4F1EAD448A9BD649B9 /* Info.plist */,
+				42F5BC8EA2D0409184E41859 /* Assets.xcassets */,
+				7E52B34260B04F11BDE72C7F /* Services */,
+				B521C87056B54AC68A5547D3 /* Models */,
+				AC46A11766FA4723B092B916 /* Views */,
+			);
+			path = IPCheckerApp;
+			sourceTree = "<group>";
+		};
+		7E52B34260B04F11BDE72C7F /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				E825BBA56A1C41B3818E2838 /* IPNetworkService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		B521C87056B54AC68A5547D3 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				14E48F5DE8E04B088CB242FB /* IPModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AC46A11766FA4723B092B916 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				93008C1B360B4BBFB353311D /* ContentView.swift */,
+				34E5ADD739DA4581BDE8B49B /* DashboardView.swift */,
+				DC1151820AD04A949F347BC1 /* PortScannerView.swift */,
+				FDD87E6D4A23484C8AC26C15 /* SpeedTestView.swift */,
+				05B81EE5E9AB420E975A9215 /* WebCompanionView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		17237AB35316428EAEE98DDF /* IPCheckerApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F0D69C4ED775447AB695178D /* Build configuration list for PBXNativeTarget "IPCheckerApp" */;
+			buildPhases = (
+				F9B15ED932A249C79139FEB4 /* Sources */,
+				353E27F9189D41038781DFEB /* Frameworks */,
+				C9D0072043564AE9B6DEC5E0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IPCheckerApp;
+			productName = IPCheckerApp;
+			productReference = 85B3084F4E14484EBB5D0768 /* IPCheckerApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8EB9E565E7854292A8EB14E4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					17237AB35316428EAEE98DDF = {
+						CreatedOnToolsVersion = 15.0;
+						DevelopmentTeam = NVNR4HSB3A;
+					};
+				};
+			};
+			buildConfigurationList = B494B52A0C6040339C67798E /* Build configuration list for PBXProject "IPCheckerApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1ABC4BD9AB114BD8B8A9DF28;
+			productRefGroup = B8C9543679DA465C97309672 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				17237AB35316428EAEE98DDF /* IPCheckerApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C9D0072043564AE9B6DEC5E0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				449842F0C1EB4D868F240458 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F9B15ED932A249C79139FEB4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				51D6A8F81C5B4E4BAF44014E /* IPCheckerApp.swift in Sources */,
+				052FB7BA4A7B40158CFCF73E /* IPNetworkService.swift in Sources */,
+				387A3F6D67414A6680BA5D74 /* IPModels.swift in Sources */,
+				A57D01C792ED45E19FCA5466 /* ContentView.swift in Sources */,
+				42FF06F9FD6D422FA9E2B079 /* DashboardView.swift in Sources */,
+				85DBB78EE28B404C9DC50EAB /* PortScannerView.swift in Sources */,
+				965BAE267FEE4975A462929B /* SpeedTestView.swift in Sources */,
+				38B3585EA08B4A8A9B68BF00 /* WebCompanionView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		E0F76CE289B24DD2B1020D4B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		DD46E671E0684FA28B5FF397 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		C4CF3318F2C14429A06770EE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NVNR4HSB3A;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = IPCheckerApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ilnaz.ipchecker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CAB7143D701C43F1AF22D51F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NVNR4HSB3A;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = IPCheckerApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ilnaz.ipchecker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B494B52A0C6040339C67798E /* Build configuration list for PBXProject "IPCheckerApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E0F76CE289B24DD2B1020D4B /* Debug */,
+				DD46E671E0684FA28B5FF397 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F0D69C4ED775447AB695178D /* Build configuration list for PBXNativeTarget "IPCheckerApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C4CF3318F2C14429A06770EE /* Debug */,
+				CAB7143D701C43F1AF22D51F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 8EB9E565E7854292A8EB14E4 /* Project object */;
+}
